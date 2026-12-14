@@ -1,0 +1,22 @@
+{
+  "answers_sha256": "3cbd2bb5301b02661289c5e6022ae1854a37aef7e77804ca3f416bcb069143a9",
+  "metamorphic_exact": 6,
+  "nominal_exact": 49,
+  "rejected_by_fault": {
+    "disagreement": 3,
+    "duplicate": 3,
+    "duplicate_trial": 3,
+    "failed_final": 3,
+    "missing": 3,
+    "orphan": 3,
+    "pending": 3,
+    "range": 3,
+    "stale": 3,
+    "state": 3,
+    "superseded_error": 3,
+    "unauthorized_stop": 3
+  },
+  "scope": "manufactured jobs only; no model or simulator evaluation",
+  "seed": "b99b3c5dacbfdf874c93eef890144da7",
+  "seed_sha256": "1c2a68eaa7612dff8892e8da324c68ab6ce1f45e9cfdd569e1c0707c7fc082b6"
+}

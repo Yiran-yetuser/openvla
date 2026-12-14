@@ -1,0 +1,139 @@
+{
+  "dev": {
+    "first_rgb_alarm_max_eef_excursion_mm": {
+      "median": 2.25189,
+      "n": 8,
+      "p90": 14.37643
+    },
+    "methods": {
+      "clock": {
+        "alarms_on_failure": 21,
+        "alarms_on_success": 2,
+        "failure_calls_remaining": 1554,
+        "n": 100,
+        "success": 79,
+        "success_calls_remaining": 63,
+        "total_calls": 13276
+      },
+      "command": {
+        "alarms_on_failure": 12,
+        "alarms_on_success": 2,
+        "failure_calls_remaining": 993,
+        "n": 100,
+        "success": 79,
+        "success_calls_remaining": 175,
+        "total_calls": 13276
+      },
+      "rgb": {
+        "alarms_on_failure": 6,
+        "alarms_on_success": 2,
+        "failure_calls_remaining": 544,
+        "n": 100,
+        "success": 79,
+        "success_calls_remaining": 208,
+        "total_calls": 13276
+      }
+    },
+    "overlap": {
+      "failure": {
+        "both": 6,
+        "command_only": 6,
+        "neither": 9,
+        "rgb_only": 0
+      },
+      "success": {
+        "both": 1,
+        "command_only": 1,
+        "neither": 76,
+        "rgb_only": 1
+      }
+    }
+  },
+  "nominal_archive_comparison": {
+    "dev": {
+      "n": 100,
+      "rgb_alert": {
+        "archived_only": 9,
+        "both": 5,
+        "fresh_only": 3,
+        "neither": 83
+      },
+      "success": {
+        "archived_only": 11,
+        "both": 70,
+        "fresh_only": 9,
+        "neither": 10
+      }
+    },
+    "test": {
+      "n": 400,
+      "rgb_alert": {
+        "archived_only": 32,
+        "both": 9,
+        "fresh_only": 19,
+        "neither": 340
+      },
+      "success": {
+        "archived_only": 38,
+        "both": 294,
+        "fresh_only": 41,
+        "neither": 27
+      }
+    }
+  },
+  "test": {
+    "first_rgb_alarm_max_eef_excursion_mm": {
+      "median": 1.25926,
+      "n": 28,
+      "p90": 3.61035
+    },
+    "methods": {
+      "clock": {
+        "alarms_on_failure": 65,
+        "alarms_on_success": 10,
+        "failure_calls_remaining": 4810,
+        "n": 400,
+        "success": 335,
+        "success_calls_remaining": 274,
+        "total_calls": 50379
+      },
+      "command": {
+        "alarms_on_failure": 40,
+        "alarms_on_success": 13,
+        "failure_calls_remaining": 4171,
+        "n": 400,
+        "success": 335,
+        "success_calls_remaining": 1406,
+        "total_calls": 50379
+      },
+      "rgb": {
+        "alarms_on_failure": 20,
+        "alarms_on_success": 8,
+        "failure_calls_remaining": 2714,
+        "n": 400,
+        "success": 335,
+        "success_calls_remaining": 988,
+        "total_calls": 50379
+      }
+    },
+    "overlap": {
+      "failure": {
+        "both": 16,
+        "command_only": 24,
+        "neither": 21,
+        "rgb_only": 4
+      },
+      "success": {
+        "both": 8,
+        "command_only": 5,
+        "neither": 322,
+        "rgb_only": 0
+      }
+    }
+  },
+  "thresholds": {
+    "clock_above": 145.0,
+    "command_mean_norm_below": 0.0617198892212355,
+    "rgb_below": 0.3
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "lock": "8370f6ca805fc69c3608a0e36421651cf4f6d862",
+  "scope": "Necessary-condition counts only. No observed token stream, EOS, or causal conclusion.",
+  "historical_short_stop_count": null,
+  "short_stop_assumptions": [
+    "Effective decoder vocabulary 32000, 256 edges, recorded LIBERO action mapping.",
+    "One prompt ending in 29871 plus 1 through 6 fresh IDs; no padding or generation postprocessing.",
+    "A low EOS ID (<31744) at the end of the returned sequence."
+  ],
+  "training_vocab_from_open_labels": 32000,
+  "input_sha256": {
+    "clean_task_split_audit_v1.json": "ac28212331930ba991eabfb462f12558cc122e33d05d0145c8ac1fbcf906d41a",
+    "clean_task_v1.json": "6f50c115f7d0e01aff5d36dfe4c8bd984615348f8395c1aae9dffa20876dd25a",
+    "clean_task_verification_v1.json": "7643ffadef54d01a406bc342fab2fecfd3f3bb41ca31dc34dec682a11e5db1c4",
+    "clean_task_closed_loop_v1.json": "02e978ab2fec3feaeaf07d5e7d1e8ef7b1421441f149f8e11bb84eba83473ea2",
+    "sim_clean_task_v1/default/EVAL-libero_spatial-openvla-2026_10_03-05_52_28--clean_task_default_v1--task6-trial0.json": "798e66b725f28fc35ec8bf9d2bb76eb1154c7c9d50ec2ec209848c9ea9480be1",
+    "sim_clean_task_v1/default/EVAL-libero_spatial-openvla-2026_10_03-05_52_28--clean_task_default_v1--task6-trial1.json": "529b13db1164ae887cfa8bc6029fce8c176b7e39bb73b5be6d0996294f5fbf2d",
+    "sim_clean_task_v1/compatible/EVAL-libero_spatial-openvla-2026_10_03-05_56_32--clean_task_compatible_v1--task6-trial0.json": "35cda06a72850345cb988cd8960c5dad3ee87ee2f24b4216f3b649cbd32f6fa5",
+    "sim_clean_task_v1/compatible/EVAL-libero_spatial-openvla-2026_10_03-05_56_32--clean_task_compatible_v1--task6-trial1.json": "ceaba060600b631aab6883bad499b0434436d606f043135472808bfb5f693e7c",
+    "modeling_prismatic.py": "9ce241c5ca09a4bed73654d0ca509baaff0fc5887d0bdd62e360ca8254f7794a",
+    "action_tokenizer.py": "fdc98fcbf5b0926ef2181db71946d23ffbfa052cf8443dc933d52c42a191352c"
+  },
+  "action_contract": "badcb7bf0b4ca5376543a313a460b2ebea4a47dfc7de8c36b44fb1d71c28bf0a",
+  "traces": {
+    "default_0": {
+      "summary": {
+        "commands": 220,
+        "short_stop": {
+          "not_excluded": 34,
+          "excluded": 186
+        },
+        "short_by_k_not_disjoint": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 34
+        },
+        "terminal_low_id": {
+          "not_excluded": 43,
+          "excluded": 177
+        },
+        "any_selected_non_action_id": {
+          "not_excluded": 90,
+          "excluded": 130
+        },
+        "any_selected_non_action_motion_id": {
+          "not_excluded": 86,
+          "excluded": 134
+        }
+      },
+      "first_command": {
+        "possible_short_lengths": [
+          6
+        ],
+        "short_stop": true,
+        "top_gripper": true,
+        "motion_boundary": true,
+        "any_boundary": true
+      }
+    },
+    "default_1": {
+      "summary": {
+        "commands": 220,
+        "short_stop": {
+          "not_excluded": 38,
+          "excluded": 182
+        },
+        "short_by_k_not_disjoint": {
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 4,
+          "5": 0,
+          "6": 33
+        },
+        "terminal_low_id": {
+          "not_excluded": 73,
+          "excluded": 147
+        },
+        "any_selected_non_action_id": {
+          "not_excluded": 78,
+          "excluded": 142
+        },
+        "any_selected_non_action_motion_id": {
+          "not_excluded": 51,
+          "excluded": 169
+        }
+      },
+      "first_command": {
+        "possible_short_lengths": [
+          6
+        ],
+        "short_stop": true,
+        "top_gripper": true,
+        "motion_boundary": true,
+        "any_boundary": true
+      }
+    },
+    "compatible_0": {
+      "summary": {
+        "commands": 220,
+        "short_stop": {
+          "not_excluded": 35,
+          "excluded": 185
+        },
+        "short_by_k_not_disjoint": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 35
+        },
+        "terminal_low_id": {
+          "not_excluded": 46,
+          "excluded": 174
+        },
+        "any_selected_non_action_id": {
+          "not_excluded": 90,
+          "excluded": 130
+        },
+        "any_selected_non_action_motion_id": {
+          "not_excluded": 84,
+          "excluded": 136
+        }
+      },
+      "first_command": {
+        "possible_short_lengths": [
+          6
+        ],
+        "short_stop": true,
+        "top_gripper": true,
+        "motion_boundary": true,
+        "any_boundary": true
+      }
+    },
+    "compatible_1": {
+      "summary": {
+        "commands": 220,
+        "short_stop": {
+          "not_excluded": 35,
+          "excluded": 185
+        },
+        "short_by_k_not_disjoint": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 2,
+          "5": 0,
+          "6": 33
+        },
+        "terminal_low_id": {
+          "not_excluded": 82,
+          "excluded": 138
+        },
+        "any_selected_non_action_id": {
+          "not_excluded": 93,
+          "excluded": 127
+        },
+        "any_selected_non_action_motion_id": {
+          "not_excluded": 54,
+          "excluded": 166
+        }
+      },
+      "first_command": {
+        "possible_short_lengths": [
+          6
+        ],
+        "short_stop": true,
+        "top_gripper": true,
+        "motion_boundary": true,
+        "any_boundary": true
+      }
+    }
+  },
+  "all_commands": {
+    "commands": 880,
+    "short_stop": {
+      "not_excluded": 142,
+      "excluded": 738
+    },
+    "short_by_k_not_disjoint": {
+      "1": 0,
+      "2": 1,
+      "3": 0,
+      "4": 6,
+      "5": 0,
+      "6": 135
+    },
+    "terminal_low_id": {
+      "not_excluded": 244,
+      "excluded": 636
+    },
+    "any_selected_non_action_id": {
+      "not_excluded": 351,
+      "excluded": 529
+    },
+    "any_selected_non_action_motion_id": {
+      "not_excluded": 275,
+      "excluded": 605
+    }
+  },
+  "first_commands_only": {
+    "commands": 4,
+    "short_stop": {
+      "not_excluded": 4,
+      "excluded": 0
+    },
+    "short_by_k_not_disjoint": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 4
+    },
+    "terminal_low_id": {
+      "not_excluded": 4,
+      "excluded": 0
+    },
+    "any_selected_non_action_id": {
+      "not_excluded": 4,
+      "excluded": 0
+    },
+    "any_selected_non_action_motion_id": {
+      "not_excluded": 4,
+      "excluded": 0
+    }
+  }
+}

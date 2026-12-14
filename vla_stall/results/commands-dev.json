@@ -1,0 +1,547 @@
+{
+  "source_sha256": "7bbb107e902555e53ff41123c12d57ce26e3426c2c639c4c13ea6b820b4a8cbc",
+  "summary": {
+    "active": 100,
+    "alarmed": 14,
+    "all": {
+      "command_vs_greedy": {
+        "both_fail": 20,
+        "both_success": 79,
+        "control": 79,
+        "delta_pp": 1.0,
+        "exact_p": 1.0,
+        "harmed": 0,
+        "intervention": 80,
+        "n": 100,
+        "rescued": 1
+      },
+      "command_vs_mass": {
+        "both_fail": 19,
+        "both_success": 80,
+        "control": 81,
+        "delta_pp": -1.0,
+        "exact_p": 1.0,
+        "harmed": 1,
+        "intervention": 80,
+        "n": 100,
+        "rescued": 0
+      },
+      "direct_edits": {
+        "command": 32,
+        "mass": 15
+      },
+      "mass_vs_greedy": {
+        "both_fail": 19,
+        "both_success": 79,
+        "control": 79,
+        "delta_pp": 2.0,
+        "exact_p": 0.5,
+        "harmed": 0,
+        "intervention": 81,
+        "n": 100,
+        "rescued": 2
+      },
+      "n": 100
+    },
+    "changed": 12,
+    "derived_startup": {
+      "direct_edits": 7,
+      "policy_steps": 13114,
+      "vs_greedy": {
+        "both_fail": 19,
+        "both_success": 79,
+        "control": 79,
+        "delta_pp": 2.0,
+        "exact_p": 0.5,
+        "harmed": 0,
+        "intervention": 81,
+        "n": 100,
+        "rescued": 2
+      }
+    },
+    "executed_calls": 2813,
+    "overlap": {
+      "both": {
+        "command_vs_greedy": {
+          "both_fail": 5,
+          "both_success": 1,
+          "control": 1,
+          "delta_pp": 14.285714,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 2,
+          "n": 7,
+          "rescued": 1
+        },
+        "command_vs_mass": {
+          "both_fail": 4,
+          "both_success": 2,
+          "control": 3,
+          "delta_pp": -14.285714,
+          "exact_p": 1.0,
+          "harmed": 1,
+          "intervention": 2,
+          "n": 7,
+          "rescued": 0
+        },
+        "direct_edits": {
+          "command": 16,
+          "mass": 15
+        },
+        "mass_vs_greedy": {
+          "both_fail": 4,
+          "both_success": 1,
+          "control": 1,
+          "delta_pp": 28.571429,
+          "exact_p": 0.5,
+          "harmed": 0,
+          "intervention": 3,
+          "n": 7,
+          "rescued": 2
+        },
+        "n": 7
+      },
+      "command_only": {
+        "command_vs_greedy": {
+          "both_fail": 6,
+          "both_success": 1,
+          "control": 1,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 1,
+          "n": 7,
+          "rescued": 0
+        },
+        "command_vs_mass": {
+          "both_fail": 6,
+          "both_success": 1,
+          "control": 1,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 1,
+          "n": 7,
+          "rescued": 0
+        },
+        "direct_edits": {
+          "command": 16,
+          "mass": 0
+        },
+        "mass_vs_greedy": {
+          "both_fail": 6,
+          "both_success": 1,
+          "control": 1,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 1,
+          "n": 7,
+          "rescued": 0
+        },
+        "n": 7
+      },
+      "neither": {
+        "command_vs_greedy": {
+          "both_fail": 9,
+          "both_success": 76,
+          "control": 76,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 76,
+          "n": 85,
+          "rescued": 0
+        },
+        "command_vs_mass": {
+          "both_fail": 9,
+          "both_success": 76,
+          "control": 76,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 76,
+          "n": 85,
+          "rescued": 0
+        },
+        "direct_edits": {
+          "command": 0,
+          "mass": 0
+        },
+        "mass_vs_greedy": {
+          "both_fail": 9,
+          "both_success": 76,
+          "control": 76,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 76,
+          "n": 85,
+          "rescued": 0
+        },
+        "n": 85
+      },
+      "rgb_only": {
+        "command_vs_greedy": {
+          "both_fail": 0,
+          "both_success": 1,
+          "control": 1,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 1,
+          "n": 1,
+          "rescued": 0
+        },
+        "command_vs_mass": {
+          "both_fail": 0,
+          "both_success": 1,
+          "control": 1,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 1,
+          "n": 1,
+          "rescued": 0
+        },
+        "direct_edits": {
+          "command": 0,
+          "mass": 0
+        },
+        "mass_vs_greedy": {
+          "both_fail": 0,
+          "both_success": 1,
+          "control": 1,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 1,
+          "n": 1,
+          "rescued": 0
+        },
+        "n": 1
+      }
+    },
+    "policy_steps": 13201,
+    "rgb_early": {
+      "command_vs_greedy": {
+        "both_fail": 1,
+        "both_success": 2,
+        "control": 2,
+        "delta_pp": 25.0,
+        "exact_p": 1.0,
+        "harmed": 0,
+        "intervention": 3,
+        "n": 4,
+        "rescued": 1
+      },
+      "command_vs_mass": {
+        "both_fail": 0,
+        "both_success": 3,
+        "control": 4,
+        "delta_pp": -25.0,
+        "exact_p": 1.0,
+        "harmed": 1,
+        "intervention": 3,
+        "n": 4,
+        "rescued": 0
+      },
+      "direct_edits": {
+        "command": 9,
+        "mass": 7
+      },
+      "mass_vs_greedy": {
+        "both_fail": 0,
+        "both_success": 2,
+        "control": 2,
+        "delta_pp": 50.0,
+        "exact_p": 0.5,
+        "harmed": 0,
+        "intervention": 4,
+        "n": 4,
+        "rescued": 2
+      },
+      "n": 4
+    },
+    "rgb_later": {
+      "command_vs_greedy": {
+        "both_fail": 4,
+        "both_success": 0,
+        "control": 0,
+        "delta_pp": 0.0,
+        "exact_p": 1.0,
+        "harmed": 0,
+        "intervention": 0,
+        "n": 4,
+        "rescued": 0
+      },
+      "command_vs_mass": {
+        "both_fail": 4,
+        "both_success": 0,
+        "control": 0,
+        "delta_pp": 0.0,
+        "exact_p": 1.0,
+        "harmed": 0,
+        "intervention": 0,
+        "n": 4,
+        "rescued": 0
+      },
+      "direct_edits": {
+        "command": 7,
+        "mass": 8
+      },
+      "mass_vs_greedy": {
+        "both_fail": 4,
+        "both_success": 0,
+        "control": 0,
+        "delta_pp": 0.0,
+        "exact_p": 1.0,
+        "harmed": 0,
+        "intervention": 0,
+        "n": 4,
+        "rescued": 0
+      },
+      "n": 4
+    }
+  },
+  "triggered": [
+    {
+      "command": 1,
+      "command_active": 1,
+      "command_calls": 146,
+      "command_diverged": 34,
+      "command_edits": 1,
+      "command_first": 34,
+      "command_steps": 146,
+      "first": 20,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 1,
+      "mass_edits": 1,
+      "mass_steps": 129,
+      "state": 0,
+      "task": 2
+    },
+    {
+      "command": 0,
+      "command_active": 15,
+      "command_calls": 220,
+      "command_diverged": 175,
+      "command_edits": 4,
+      "command_first": 149,
+      "command_steps": 220,
+      "first": -1,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 0,
+      "mass_steps": 220,
+      "state": 4,
+      "task": 2
+    },
+    {
+      "command": 0,
+      "command_active": 7,
+      "command_calls": 220,
+      "command_diverged": 199,
+      "command_edits": 1,
+      "command_first": 173,
+      "command_steps": 220,
+      "first": -1,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 0,
+      "mass_steps": 220,
+      "state": 5,
+      "task": 2
+    },
+    {
+      "command": 0,
+      "command_active": 10,
+      "command_calls": 220,
+      "command_diverged": 20,
+      "command_edits": 6,
+      "command_first": 20,
+      "command_steps": 220,
+      "first": 20,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 1,
+      "mass_edits": 4,
+      "mass_steps": 150,
+      "state": 8,
+      "task": 2
+    },
+    {
+      "command": 1,
+      "command_active": 4,
+      "command_calls": 115,
+      "command_diverged": 20,
+      "command_edits": 2,
+      "command_first": 20,
+      "command_steps": 115,
+      "first": 20,
+      "greedy": 1,
+      "greedy_steps": 116,
+      "mass": 1,
+      "mass_edits": 2,
+      "mass_steps": 115,
+      "state": 1,
+      "task": 3
+    },
+    {
+      "command": 0,
+      "command_active": 11,
+      "command_calls": 220,
+      "command_diverged": 137,
+      "command_edits": 4,
+      "command_first": 137,
+      "command_steps": 220,
+      "first": 142,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 3,
+      "mass_steps": 220,
+      "state": 4,
+      "task": 3
+    },
+    {
+      "command": 0,
+      "command_active": 6,
+      "command_calls": 220,
+      "command_diverged": 177,
+      "command_edits": 1,
+      "command_first": 177,
+      "command_steps": 220,
+      "first": 184,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 1,
+      "mass_steps": 220,
+      "state": 5,
+      "task": 3
+    },
+    {
+      "command": 0,
+      "command_active": 15,
+      "command_calls": 220,
+      "command_diverged": -1,
+      "command_edits": 0,
+      "command_first": 158,
+      "command_steps": 220,
+      "first": 202,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 0,
+      "mass_steps": 220,
+      "state": 8,
+      "task": 3
+    },
+    {
+      "command": 0,
+      "command_active": 2,
+      "command_calls": 220,
+      "command_diverged": 201,
+      "command_edits": 2,
+      "command_first": 201,
+      "command_steps": 220,
+      "first": 208,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 4,
+      "mass_steps": 220,
+      "state": 5,
+      "task": 6
+    },
+    {
+      "command": 0,
+      "command_active": 8,
+      "command_calls": 220,
+      "command_diverged": 193,
+      "command_edits": 5,
+      "command_first": 191,
+      "command_steps": 220,
+      "first": -1,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 0,
+      "mass_steps": 220,
+      "state": 3,
+      "task": 7
+    },
+    {
+      "command": 1,
+      "command_active": 5,
+      "command_calls": 132,
+      "command_diverged": -1,
+      "command_edits": 0,
+      "command_first": 53,
+      "command_steps": 132,
+      "first": -1,
+      "greedy": 1,
+      "greedy_steps": 132,
+      "mass": 1,
+      "mass_edits": 0,
+      "mass_steps": 132,
+      "state": 4,
+      "task": 7
+    },
+    {
+      "command": 0,
+      "command_active": 3,
+      "command_calls": 220,
+      "command_diverged": 145,
+      "command_edits": 1,
+      "command_first": 145,
+      "command_steps": 220,
+      "first": -1,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 0,
+      "mass_steps": 220,
+      "state": 7,
+      "task": 7
+    },
+    {
+      "command": 0,
+      "command_active": 10,
+      "command_calls": 220,
+      "command_diverged": 136,
+      "command_edits": 3,
+      "command_first": 133,
+      "command_steps": 220,
+      "first": -1,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 0,
+      "mass_steps": 220,
+      "state": 9,
+      "task": 7
+    },
+    {
+      "command": 0,
+      "command_active": 3,
+      "command_calls": 220,
+      "command_diverged": 130,
+      "command_edits": 2,
+      "command_first": 129,
+      "command_steps": 220,
+      "first": -1,
+      "greedy": 0,
+      "greedy_steps": 220,
+      "mass": 0,
+      "mass_edits": 0,
+      "mass_steps": 220,
+      "state": 4,
+      "task": 8
+    }
+  ]
+}

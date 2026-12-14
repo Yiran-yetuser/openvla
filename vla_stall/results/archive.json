@@ -1,0 +1,206 @@
+{
+  "calibration": {
+    "max_success_alerts": 4,
+    "official_dev_successes": 81
+  },
+  "groups": {
+    "local_dev": {
+      "clock": {
+        "alarms_on_failure": 98,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 7840,
+        "n": 100,
+        "success": 2,
+        "success_calls_remaining": 33,
+        "total_calls": 21824
+      },
+      "ema_cusum": {
+        "alarms_on_failure": 96,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 14445,
+        "n": 100,
+        "success": 2,
+        "success_calls_remaining": 118,
+        "total_calls": 21824
+      },
+      "frame_mad": {
+        "alarms_on_failure": 97,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 16675,
+        "n": 100,
+        "success": 2,
+        "success_calls_remaining": 153,
+        "total_calls": 21824
+      },
+      "span": {
+        "alarms_on_failure": 97,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 16779,
+        "n": 100,
+        "success": 2,
+        "success_calls_remaining": 153,
+        "total_calls": 21824
+      }
+    },
+    "local_test": {
+      "clock": {
+        "alarms_on_failure": 397,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 31760,
+        "n": 400,
+        "success": 3,
+        "success_calls_remaining": 58,
+        "total_calls": 87761
+      },
+      "ema_cusum": {
+        "alarms_on_failure": 395,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 59241,
+        "n": 400,
+        "success": 3,
+        "success_calls_remaining": 70,
+        "total_calls": 87761
+      },
+      "frame_mad": {
+        "alarms_on_failure": 391,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 69906,
+        "n": 400,
+        "success": 3,
+        "success_calls_remaining": 98,
+        "total_calls": 87761
+      },
+      "span": {
+        "alarms_on_failure": 393,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 70289,
+        "n": 400,
+        "success": 3,
+        "success_calls_remaining": 102,
+        "total_calls": 87761
+      }
+    },
+    "official_dev": {
+      "clock": {
+        "alarms_on_failure": 19,
+        "alarms_on_success": 4,
+        "failure_calls_remaining": 1520,
+        "n": 100,
+        "success": 81,
+        "success_calls_remaining": 165,
+        "total_calls": 13134
+      },
+      "ema_cusum": {
+        "alarms_on_failure": 11,
+        "alarms_on_success": 4,
+        "failure_calls_remaining": 982,
+        "n": 100,
+        "success": 81,
+        "success_calls_remaining": 352,
+        "total_calls": 13134
+      },
+      "frame_mad": {
+        "alarms_on_failure": 9,
+        "alarms_on_success": 4,
+        "failure_calls_remaining": 1315,
+        "n": 100,
+        "success": 81,
+        "success_calls_remaining": 563,
+        "total_calls": 13134
+      },
+      "span": {
+        "alarms_on_failure": 10,
+        "alarms_on_success": 4,
+        "failure_calls_remaining": 1386,
+        "n": 100,
+        "success": 81,
+        "success_calls_remaining": 563,
+        "total_calls": 13134
+      }
+    },
+    "official_test": {
+      "clock": {
+        "alarms_on_failure": 68,
+        "alarms_on_success": 17,
+        "failure_calls_remaining": 5440,
+        "n": 400,
+        "success": 332,
+        "success_calls_remaining": 242,
+        "total_calls": 50519
+      },
+      "ema_cusum": {
+        "alarms_on_failure": 27,
+        "alarms_on_success": 9,
+        "failure_calls_remaining": 2304,
+        "n": 400,
+        "success": 332,
+        "success_calls_remaining": 712,
+        "total_calls": 50519
+      },
+      "frame_mad": {
+        "alarms_on_failure": 22,
+        "alarms_on_success": 15,
+        "failure_calls_remaining": 2422,
+        "n": 400,
+        "success": 332,
+        "success_calls_remaining": 1708,
+        "total_calls": 50519
+      },
+      "span": {
+        "alarms_on_failure": 27,
+        "alarms_on_success": 14,
+        "failure_calls_remaining": 2806,
+        "n": 400,
+        "success": 332,
+        "success_calls_remaining": 1625,
+        "total_calls": 50519
+      }
+    },
+    "pilot_dev": {
+      "clock": {
+        "alarms_on_failure": 72,
+        "alarms_on_success": 2,
+        "failure_calls_remaining": 5760,
+        "n": 100,
+        "success": 28,
+        "success_calls_remaining": 73,
+        "total_calls": 18872
+      },
+      "ema_cusum": {
+        "alarms_on_failure": 25,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 2759,
+        "n": 100,
+        "success": 28,
+        "success_calls_remaining": 105,
+        "total_calls": 18872
+      },
+      "frame_mad": {
+        "alarms_on_failure": 12,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 1502,
+        "n": 100,
+        "success": 28,
+        "success_calls_remaining": 135,
+        "total_calls": 18872
+      },
+      "span": {
+        "alarms_on_failure": 13,
+        "alarms_on_success": 1,
+        "failure_calls_remaining": 1625,
+        "n": 100,
+        "success": 28,
+        "success_calls_remaining": 137,
+        "total_calls": 18872
+      }
+    }
+  },
+  "signals_sha256": "44c3a24e4c6d05799776452779af97871604a40c98cfae7380e3aad01c7dc43d",
+  "source": "archived MP4, pre-action frames",
+  "thresholds": {
+    "clock": 139.0,
+    "ema_cusum": 76.17428357131995,
+    "frame_mad": -0.04274553433060646,
+    "span": -0.3
+  }
+}

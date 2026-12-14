@@ -1,0 +1,285 @@
+{
+  "ledger_sha256": "07e014604f6e5e36f5117e5587f17b99fdaff9c8de5f6c84e9c285bd1b2cf1ce",
+  "manifest": {
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "grid_sha256": "97a72bc95247ebc1bfab138428b751b885508c041006268db50e359b80bb0c70",
+    "hash_seed": "7",
+    "libero": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+    "libraries": {
+      "Pillow": "13.0.0",
+      "accelerate": "0.30.1",
+      "bitsandbytes": "0.50.2",
+      "mujoco": "3.2.0",
+      "numpy": "1.26.4",
+      "opencv-python": "4.11.0.86",
+      "peft": "0.11.1",
+      "robosuite": "1.4.1",
+      "tensorflow-cpu": "2.19.1",
+      "timm": "0.9.10",
+      "tokenizers": "0.19.1",
+      "torch": "2.11.0",
+      "torchvision": "0.26.0",
+      "transformers": "4.40.1"
+    },
+    "methods": [
+      "greedy",
+      "sham",
+      "crop",
+      "mask",
+      "mass"
+    ],
+    "precision": "NF4/BF16, double quantization off, SDPA",
+    "python": "3.12.16",
+    "seed": 7,
+    "sources": {
+      "experiments/robot/libero/action_contract.py": "08aadea5d454b92a4082e67d4a8f1276f79e152e210ef6d0f351a6ea70ed8759",
+      "experiments/robot/libero/libero_utils.py": "6c162ce0954c8659018ee8ff1604a33904b50ac0631a8ca0f8bf1f7a4d25181d",
+      "experiments/robot/openvla_utils.py": "df4b4a4a54896825be3cb0500a02f1fa2afe98d39f9f4b9c9f7d25a8ed049b5e",
+      "experiments/robot/robot_utils.py": "d513c071fb8eaade42a5bc591a48022c11b63bfd58380d0cf319dcc3bdabb976",
+      "prismatic/extern/hf/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prismatic/extern/hf/configuration_prismatic.py": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+      "prismatic/extern/hf/modeling_prismatic.py": "9ce241c5ca09a4bed73654d0ca509baaff0fc5887d0bdd62e360ca8254f7794a",
+      "prismatic/extern/hf/processing_prismatic.py": "2474a5c3fdd4ff15234924636dc0ead6419c89f49699193be47dbb87510a5425",
+      "prismatic/vla/__init__.py": "c3b19ba339cbd2b57a689779f6ffa90e817750bdb31455a65ecfd5d980b584ce",
+      "vla_stall/__init__.py": "96f1226bff9e1c65f8d1553beca05311178e35b35af49dac7a96d937ed21a9e5",
+      "vla_stall/decoder.py": "f79a1c4684279665f75bc4dfa9b2bfd6f8d900dfc28a866689fe241bce21d4cf",
+      "vla_stall/libero.py": "e5925b9783760f594a40365bf86aac5847b52df68b1923d2ba36e0c3746d4bef",
+      "vla_stall/monitor.py": "3873ae13a83522daa678804907b425d730f0bb7eaf52cd544c166d1d180aaff8",
+      "vla_stall/rollout.py": "655a970d380e99bf1ab06260fe6c00a4ae23ec04e4e058120f34b88ffd4cddc1",
+      "vla_stall/study.py": "f562d872d80d7d58e3b71e1eb1ede0af0061c64f9af0be93a6e1d42976c61a05",
+      "vla_stall/weights.json": "e41db8ad3e885ede774632f87f2c580afd806d0821dda510b0c5d274534ba0ea"
+    },
+    "split": "dev",
+    "weights": "962318cec55ac10993ff0f5f43eda9a270b4c873"
+  },
+  "summary": {
+    "alerts_on_failure": 6,
+    "alerts_on_success": 2,
+    "baseline": 79,
+    "comparisons": {
+      "crop_vs_greedy": {
+        "both_fail": 19,
+        "both_success": 79,
+        "control": 79,
+        "delta_pp": 2.0,
+        "exact_p": 0.5,
+        "harmed": 0,
+        "intervention": 81,
+        "leave_one_task_out_pp": [
+          0.0,
+          2.222222
+        ],
+        "n": 100,
+        "rescued": 2,
+        "task_deltas": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "mask_vs_greedy": {
+        "both_fail": 19,
+        "both_success": 79,
+        "control": 79,
+        "delta_pp": 2.0,
+        "exact_p": 0.5,
+        "harmed": 0,
+        "intervention": 81,
+        "leave_one_task_out_pp": [
+          0.0,
+          2.222222
+        ],
+        "n": 100,
+        "rescued": 2,
+        "task_deltas": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "mass_vs_crop": {
+        "both_fail": 19,
+        "both_success": 81,
+        "control": 81,
+        "delta_pp": 0.0,
+        "exact_p": 1.0,
+        "harmed": 0,
+        "intervention": 81,
+        "leave_one_task_out_pp": [
+          0.0,
+          0.0
+        ],
+        "n": 100,
+        "rescued": 0,
+        "task_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "mass_vs_greedy": {
+        "both_fail": 19,
+        "both_success": 79,
+        "control": 79,
+        "delta_pp": 2.0,
+        "exact_p": 0.5,
+        "harmed": 0,
+        "intervention": 81,
+        "leave_one_task_out_pp": [
+          0.0,
+          2.222222
+        ],
+        "n": 100,
+        "rescued": 2,
+        "task_deltas": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "mass_vs_mask": {
+        "both_fail": 19,
+        "both_success": 81,
+        "control": 81,
+        "delta_pp": 0.0,
+        "exact_p": 1.0,
+        "harmed": 0,
+        "intervention": 81,
+        "leave_one_task_out_pp": [
+          0.0,
+          0.0
+        ],
+        "n": 100,
+        "rescued": 0,
+        "task_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "sham_vs_greedy": {
+        "both_fail": 21,
+        "both_success": 79,
+        "control": 79,
+        "delta_pp": 0.0,
+        "exact_p": 1.0,
+        "harmed": 0,
+        "intervention": 79,
+        "leave_one_task_out_pp": [
+          0.0,
+          0.0
+        ],
+        "n": 100,
+        "rescued": 0,
+        "task_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "crop": {
+      "active_decisions": 36,
+      "changed_trajectories": 6,
+      "direct_edits": 0
+    },
+    "executed_calls": {
+      "crop": 582,
+      "greedy": 13276,
+      "mask": 587,
+      "mass": 590,
+      "sham": 752
+    },
+    "mask": {
+      "active_decisions": 26,
+      "changed_trajectories": 7,
+      "direct_edits": 17
+    },
+    "mask_mass_forks": {
+      "different_size": {
+        "both_success": 2,
+        "mask_only": 0,
+        "mass_only": 0,
+        "n": 3
+      },
+      "same_actions": {
+        "both_success": 1,
+        "mask_only": 0,
+        "mass_only": 0,
+        "n": 1
+      },
+      "weak_support": {
+        "both_success": 1,
+        "mask_only": 0,
+        "mass_only": 0,
+        "n": 4
+      }
+    },
+    "mass": {
+      "active_decisions": 36,
+      "changed_trajectories": 6,
+      "direct_edits": 15
+    },
+    "median_episode_monitor_us": 120.0,
+    "median_episode_policy_us": 211776.0,
+    "median_first": 81.0,
+    "n": 100,
+    "policy_steps": {
+      "crop": 13106,
+      "greedy": 13276,
+      "mask": 13111,
+      "mass": 13114,
+      "sham": 13276
+    },
+    "sham": {
+      "active_decisions": 61,
+      "changed_trajectories": 0,
+      "direct_edits": 0
+    },
+    "split": "dev",
+    "triggered": 8
+  }
+}

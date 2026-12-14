@@ -1,0 +1,124 @@
+{
+  "lock": "43f7b56d992828fa2432d985af28e8de2fc3ae00",
+  "scope": "Adjacent-checkpoint stress test on the same two teacher trajectories.",
+  "phase_pairs": 15129,
+  "full_xyz_mae": {
+    "394_bins": {
+      "0": 69.5799458,
+      "10": 59.87533875,
+      "zero": 58.39566396,
+      "25": 52.24932249,
+      "50": 31.01626016
+    },
+    "394_raw": {
+      "0": 0.40373743,
+      "10": 0.35151146,
+      "zero": 0.34565186,
+      "25": 0.30698572,
+      "50": 0.18680852
+    },
+    "212_bins": {
+      "0": 68.20325203,
+      "10": 56.12737127,
+      "zero": 49.66666667,
+      "25": 36.59349593,
+      "50": 21.47154472
+    }
+  },
+  "budgets": {
+    "6": {
+      "0_to_10": {
+        "pair_only_hits": 11628,
+        "with_zero_hits": 3825,
+        "with_zero_by_episode": {
+          "394": 51,
+          "212": 75
+        },
+        "meets_95pct": false
+      },
+      "10_to_25": {
+        "pair_only_hits": 9225,
+        "with_zero_hits": 7128,
+        "with_zero_by_episode": {
+          "394": 66,
+          "212": 108
+        },
+        "meets_95pct": false
+      },
+      "25_to_50": {
+        "pair_only_hits": 15129,
+        "with_zero_hits": 15129,
+        "with_zero_by_episode": {
+          "394": 123,
+          "212": 123
+        },
+        "meets_95pct": true
+      },
+      "0_to_50": {
+        "pair_only_hits": 15129,
+        "with_zero_hits": 15129,
+        "with_zero_by_episode": {
+          "394": 123,
+          "212": 123
+        },
+        "meets_95pct": true
+      },
+      "all_adjacent": {
+        "pair_only_hits": 6156,
+        "with_zero_hits": 1620,
+        "with_zero_by_episode": {
+          "394": 27,
+          "212": 60
+        },
+        "meets_95pct": false
+      }
+    },
+    "24": {
+      "0_to_10": {
+        "pair_only_hits": 14760,
+        "with_zero_hits": 7749,
+        "with_zero_by_episode": {
+          "394": 63,
+          "212": 123
+        },
+        "meets_95pct": false
+      },
+      "10_to_25": {
+        "pair_only_hits": 14760,
+        "with_zero_hits": 14760,
+        "with_zero_by_episode": {
+          "394": 120,
+          "212": 123
+        },
+        "meets_95pct": true
+      },
+      "25_to_50": {
+        "pair_only_hits": 15129,
+        "with_zero_hits": 15129,
+        "with_zero_by_episode": {
+          "394": 123,
+          "212": 123
+        },
+        "meets_95pct": true
+      },
+      "0_to_50": {
+        "pair_only_hits": 15129,
+        "with_zero_hits": 15129,
+        "with_zero_by_episode": {
+          "394": 123,
+          "212": 123
+        },
+        "meets_95pct": true
+      },
+      "all_adjacent": {
+        "pair_only_hits": 14391,
+        "with_zero_hits": 7749,
+        "with_zero_by_episode": {
+          "394": 63,
+          "212": 123
+        },
+        "meets_95pct": false
+      }
+    }
+  }
+}

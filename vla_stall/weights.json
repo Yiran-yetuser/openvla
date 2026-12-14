@@ -1,0 +1,50 @@
+{
+  "repo": "openvla/openvla-7b-finetuned-libero-spatial",
+  "revision": "962318cec55ac10993ff0f5f43eda9a270b4c873",
+  "sha256": {
+    "added_tokens.json": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1",
+    "config.json": "a2de1404c39c5608cc11917904ec610bf55a35b670b02db2ad71efb04a80b39e",
+    "dataset_statistics.json": "7636449e2a70f48b42713237c57031bb95a6df1dfd81ef913d756d7d2626b1df",
+    "generation_config.json": "67fbe17b12e8beb5be98eb911483971cc78589e51a37ac0cce9cd499d06a8bf1",
+    "model-00001-of-00004.safetensors": "094ba8d798d0e13152230897e893d4d12ca3fe11ddb218f27545b1e6e7536134",
+    "model-00002-of-00004.safetensors": "086780bb21b61eee9fb54acc0b938017c599e9d741bcdda18da23c4617fa36d7",
+    "model-00003-of-00004.safetensors": "d696e042cf49abd0b5846e73cbd4931d75a5467ae44857bf8e54a90ed6588308",
+    "model-00004-of-00004.safetensors": "234f92229d4055749c17e904e4d3f1c9a9af3eb13f96f14eaaa4530c0c376473",
+    "model.safetensors.index.json": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+    "preprocessor_config.json": "52ca6dd7fb31a2757658f94775b659553bc3532ab04babef02779387b3dec214",
+    "special_tokens_map.json": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61",
+    "tokenizer.json": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527",
+    "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+    "tokenizer_config.json": "0d9176185eb68a54a7be757961c1957b979920cc81339c4def0202dae5b602bc"
+  },
+  "contract": "c1ae4709b68e5bc4ddd41ea8b6f0eaba25c84cc489dfe923f7214504ccf3a066",
+  "action": {
+    "q01": [
+      -0.7454732114076613,
+      -0.6616071462631226,
+      -0.9375,
+      -0.1071428582072258,
+      -0.20678570866584778,
+      -0.1842857152223587,
+      0.0
+    ],
+    "q99": [
+      0.9375,
+      0.8758928775787354,
+      0.9321428537368774,
+      0.1039285734295845,
+      0.17678570747375488,
+      0.14571428298950195,
+      1.0
+    ],
+    "mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ]
+  }
+}

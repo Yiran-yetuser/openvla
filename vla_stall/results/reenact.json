@@ -1,0 +1,186 @@
+{
+  "EVAL-libero_spatial-openvla-2026_10_03-05_56_32--clean_task_compatible_v1--task6-trial0.json": {
+    "reused": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 5.086798927062909e-12,
+      "image_hashes": 220,
+      "matching_images": 177,
+      "rgb_stream_sha256": "7d18352240d5110a18c06018beea66f9a4e83e32e375ae6bc4745caf20836b7b",
+      "eef_stream_sha256": "96ed4d64b871262010c3ea1fe1eeb35f6bd3b897e568cdf9a45ccf04f05b3fc1",
+      "alarm": null
+    },
+    "fresh": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 5.086798927062909e-12,
+      "image_hashes": 220,
+      "matching_images": 177,
+      "rgb_stream_sha256": "7d18352240d5110a18c06018beea66f9a4e83e32e375ae6bc4745caf20836b7b",
+      "eef_stream_sha256": "96ed4d64b871262010c3ea1fe1eeb35f6bd3b897e568cdf9a45ccf04f05b3fc1",
+      "alarm": null
+    },
+    "fresh_repeats": 2
+  },
+  "EVAL-libero_spatial-openvla-2026_10_03-05_56_32--clean_task_compatible_v1--task6-trial1.json": {
+    "reused": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 1.2288278873444316e-07,
+      "image_hashes": 220,
+      "matching_images": 106,
+      "rgb_stream_sha256": "8eed061689d5427d3105a9158711105cc16f2c4121fa520c047e2041873a1ad0",
+      "eef_stream_sha256": "ae9b410dde6ad2182a36662e2708ffae2bc87f7c42d328c746c76d020e4f7bde",
+      "alarm": null
+    },
+    "fresh": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 6.381637192916189e-08,
+      "image_hashes": 220,
+      "matching_images": 0,
+      "rgb_stream_sha256": "9d94c49218146c7a1a6ef25cadbbf75a14f67249fb724d294f26943ac24adee3",
+      "eef_stream_sha256": "64678a36d334794a493355cf8bd82e0588dec5e721c96162f381546752b94356",
+      "alarm": null
+    },
+    "fresh_repeats": 2
+  },
+  "EVAL-libero_spatial-openvla-2026_10_03-05_52_28--clean_task_default_v1--task6-trial0.json": {
+    "reused": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 9.592987110552348e-08,
+      "image_hashes": 220,
+      "matching_images": 178,
+      "rgb_stream_sha256": "15ac19f928fd0b6244ff38c9198932fa16394231b3da4f1c27760a97be63a00d",
+      "eef_stream_sha256": "bf9a69e26ccb048a4c3d387e8afd991f7ee2167b5932fc243d67daff3e2b14dd",
+      "alarm": null
+    },
+    "fresh": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 9.592987110552348e-08,
+      "image_hashes": 220,
+      "matching_images": 178,
+      "rgb_stream_sha256": "15ac19f928fd0b6244ff38c9198932fa16394231b3da4f1c27760a97be63a00d",
+      "eef_stream_sha256": "bf9a69e26ccb048a4c3d387e8afd991f7ee2167b5932fc243d67daff3e2b14dd",
+      "alarm": null
+    },
+    "fresh_repeats": 2
+  },
+  "EVAL-libero_spatial-openvla-2026_10_03-05_52_28--clean_task_default_v1--task6-trial1.json": {
+    "reused": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 6.5888690707528224e-12,
+      "image_hashes": 220,
+      "matching_images": 140,
+      "rgb_stream_sha256": "e8b06194edc1b5b413e74cecee0e0328e4715043b4e21072dc5d8763256e5475",
+      "eef_stream_sha256": "d91d742e506965c4c0b0a5177904e86247c056a2c0ac9ef516c6ee331c55450b",
+      "alarm": null
+    },
+    "fresh": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 6.360117965188846e-12,
+      "image_hashes": 220,
+      "matching_images": 0,
+      "rgb_stream_sha256": "37ee7ffddcc6921c9919171c351f2ae8aeaeefb14c8db5e89a197a53393f9165",
+      "eef_stream_sha256": "ea971cc160de65371f2af24d14dbc89a3224623d9763ecfe929ab70f778fc214",
+      "alarm": null
+    },
+    "fresh_repeats": 2
+  },
+  "EVAL-libero_spatial-openvla-2026_10_01-02_04_18--diagnostic_full3500_task0--task0-trial0.json": {
+    "reused": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 1.0627669796093812e-15,
+      "image_hashes": 0,
+      "matching_images": 0,
+      "rgb_stream_sha256": "afba4d49b8b479d7922b2feaa5e4959b171f0dac58ac2bf552d292ae93a799bb",
+      "eef_stream_sha256": "b50ef8efd25ec152f6167a3c7575a8c4279326a8cba07fe091b8851fdc8620ae",
+      "alarm": 20
+    },
+    "fresh": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 1.0627669796093812e-15,
+      "image_hashes": 0,
+      "matching_images": 0,
+      "rgb_stream_sha256": "afba4d49b8b479d7922b2feaa5e4959b171f0dac58ac2bf552d292ae93a799bb",
+      "eef_stream_sha256": "b50ef8efd25ec152f6167a3c7575a8c4279326a8cba07fe091b8851fdc8620ae",
+      "alarm": 20
+    },
+    "fresh_repeats": 2
+  },
+  "EVAL-libero_spatial-openvla-2026_10_01-02_04_18--diagnostic_full3500_task0--task0-trial1.json": {
+    "reused": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 2.4847151100229447e-16,
+      "image_hashes": 0,
+      "matching_images": 0,
+      "rgb_stream_sha256": "cf7fa3f24b6c72325fc2f0137e50e56d43ce69369c762f0266f40966f8d781be",
+      "eef_stream_sha256": "5b08a600a3cafea2a162927c92a00f2a0083c8058193f73eef62e511cd67228e",
+      "alarm": 20
+    },
+    "fresh": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 2.4847151100229447e-16,
+      "image_hashes": 0,
+      "matching_images": 0,
+      "rgb_stream_sha256": "9f7684c61ac89358ba35a2f2cd81e124f2dd8c22640f0ef9d0c15baa4546ed2f",
+      "eef_stream_sha256": "5b08a600a3cafea2a162927c92a00f2a0083c8058193f73eef62e511cd67228e",
+      "alarm": 20
+    },
+    "fresh_repeats": 2
+  },
+  "EVAL-libero_spatial-openvla-2026_10_01-03_01_26--diagnostic_official_task0--task0-trial0.json": {
+    "reused": {
+      "steps": 80,
+      "success": true,
+      "max_eef_difference_m": 1.2058807434486651e-14,
+      "image_hashes": 0,
+      "matching_images": 0,
+      "rgb_stream_sha256": "5bd6fa92e6a1506275b1c67761c5bde285f85142062929bc1089e75ae8f19b59",
+      "eef_stream_sha256": "50a98ba662561bbcb05bbf2c0509f723e26c1b39785b79ea9053206965e56bdb",
+      "alarm": null
+    },
+    "fresh": {
+      "steps": 80,
+      "success": true,
+      "max_eef_difference_m": 1.2058807434486651e-14,
+      "image_hashes": 0,
+      "matching_images": 0,
+      "rgb_stream_sha256": "5bd6fa92e6a1506275b1c67761c5bde285f85142062929bc1089e75ae8f19b59",
+      "eef_stream_sha256": "50a98ba662561bbcb05bbf2c0509f723e26c1b39785b79ea9053206965e56bdb",
+      "alarm": null
+    },
+    "fresh_repeats": 2
+  },
+  "EVAL-libero_spatial-openvla-2026_10_01-03_01_26--diagnostic_official_task0--task0-trial1.json": {
+    "reused": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 1.5098752515261554e-15,
+      "image_hashes": 0,
+      "matching_images": 0,
+      "rgb_stream_sha256": "5777a8f1603fc3a6ade5077dab2d0cb11f03f140699a4be6e95ab8b83fa1ccc7",
+      "eef_stream_sha256": "798e80ae6f0acf7e3442e2b0b4e39528f23bfb0d6aaff2225b8157ccf69afda5",
+      "alarm": 21
+    },
+    "fresh": {
+      "steps": 220,
+      "success": false,
+      "max_eef_difference_m": 1.5098752515261554e-15,
+      "image_hashes": 0,
+      "matching_images": 0,
+      "rgb_stream_sha256": "a0c5e379ae9c0737fed1c2882d43cf3d907548eba2b1f75d5e0ab11a15276bee",
+      "eef_stream_sha256": "798e80ae6f0acf7e3442e2b0b4e39528f23bfb0d6aaff2225b8157ccf69afda5",
+      "alarm": 21
+    },
+    "fresh_repeats": 2
+  }
+}

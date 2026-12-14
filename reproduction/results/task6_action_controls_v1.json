@@ -1,0 +1,550 @@
+{
+  "lock": "73febd046c8dd6ca35b83ae43faca187739cad1d",
+  "scope": "Archived action-only checks. No model execution, new images or simulator runs.",
+  "input_sha256": {
+    "clean_task_split_audit_v1.json": "ac28212331930ba991eabfb462f12558cc122e33d05d0145c8ac1fbcf906d41a",
+    "clean_task_v1.json": "6f50c115f7d0e01aff5d36dfe4c8bd984615348f8395c1aae9dffa20876dd25a",
+    "clean_task_verification_v1.json": "7643ffadef54d01a406bc342fab2fecfd3f3bb41ca31dc34dec682a11e5db1c4",
+    "expert_correspondence_v1.json": "f0f2a852e0f1fb11e7bade60e6366f525cbe23b21e851727874911a74f8b0272",
+    "expert_replay_v1.json": "b6e0471cb57f7dd547592629020e859907cb941d94e3da0309d799e98bc5924a",
+    "clean_task_closed_loop_v1.json": "02e978ab2fec3feaeaf07d5e7d1e8ef7b1421441f149f8e11bb84eba83473ea2"
+  },
+  "episode394_raw_xyz": {
+    "all_eligible": {
+      "frames": 123,
+      "outside_training_quantiles_xyz": [
+        6,
+        0,
+        7
+      ],
+      "mae": {
+        "step0": 0.40373743,
+        "step50": 0.18680852,
+        "zero": 0.34565186,
+        "decoded_label": 0.00351146
+      },
+      "beats_both": true
+    },
+    "fixed_stages": {
+      "frames": 3,
+      "outside_training_quantiles_xyz": [
+        0,
+        0,
+        0
+      ],
+      "mae": {
+        "step0": 0.19109746,
+        "step50": 0.20764473,
+        "zero": 0.09047619,
+        "decoded_label": 0.00116106
+      },
+      "beats_both": false
+    }
+  },
+  "expert_controls": {
+    "185": {
+      "events": [
+        {
+          "step": 43,
+          "direction": "close",
+          "aligned_gap_delta": 0.01172735,
+          "response": "agree"
+        },
+        {
+          "step": 92,
+          "direction": "open",
+          "aligned_gap_delta": 0.00677273,
+          "response": "agree"
+        }
+      ],
+      "counts": {
+        "agree": 2,
+        "oppose": 0,
+        "flat": 0,
+        "excluded": 0
+      },
+      "eligible": 2,
+      "both_directions_no_opposition": true,
+      "strict_majority": true
+    },
+    "394": {
+      "events": [
+        {
+          "step": 53,
+          "direction": "close",
+          "aligned_gap_delta": 0.01183991,
+          "response": "agree"
+        },
+        {
+          "step": 118,
+          "direction": "open",
+          "aligned_gap_delta": 0.0065035,
+          "response": "agree"
+        }
+      ],
+      "counts": {
+        "agree": 2,
+        "oppose": 0,
+        "flat": 0,
+        "excluded": 0
+      },
+      "eligible": 2,
+      "both_directions_no_opposition": true,
+      "strict_majority": true
+    }
+  },
+  "pilot": {
+    "default_0": {
+      "conversion": {
+        "checked": 220,
+        "reversed_sign_matches": 0
+      },
+      "response": {
+        "events": [
+          {
+            "step": 42,
+            "direction": "close",
+            "aligned_gap_delta": 0.01172721,
+            "response": "agree"
+          },
+          {
+            "step": 186,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 187,
+            "direction": "close",
+            "response": "excluded"
+          }
+        ],
+        "counts": {
+          "agree": 1,
+          "oppose": 0,
+          "flat": 0,
+          "excluded": 2
+        },
+        "eligible": 1,
+        "both_directions_no_opposition": false,
+        "strict_majority": true
+      }
+    },
+    "default_1": {
+      "conversion": {
+        "checked": 220,
+        "reversed_sign_matches": 0
+      },
+      "response": {
+        "events": [
+          {
+            "step": 42,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 43,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 44,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 87,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 88,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 96,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 97,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 136,
+            "direction": "open",
+            "aligned_gap_delta": 0.01125856,
+            "response": "agree"
+          },
+          {
+            "step": 141,
+            "direction": "close",
+            "aligned_gap_delta": -0.00388176,
+            "response": "oppose"
+          },
+          {
+            "step": 151,
+            "direction": "open",
+            "aligned_gap_delta": 0.00976078,
+            "response": "agree"
+          },
+          {
+            "step": 157,
+            "direction": "close",
+            "aligned_gap_delta": -0.00428144,
+            "response": "oppose"
+          },
+          {
+            "step": 163,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 164,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 165,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 166,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 177,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 179,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 187,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 188,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 195,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 196,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 201,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 202,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 204,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 207,
+            "direction": "close",
+            "aligned_gap_delta": -0.00124647,
+            "response": "oppose"
+          },
+          {
+            "step": 210,
+            "direction": "open",
+            "aligned_gap_delta": 0.00138385,
+            "response": "agree"
+          },
+          {
+            "step": 215,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 216,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 217,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 219,
+            "direction": "open",
+            "response": "excluded"
+          }
+        ],
+        "counts": {
+          "agree": 3,
+          "oppose": 3,
+          "flat": 0,
+          "excluded": 24
+        },
+        "eligible": 6,
+        "both_directions_no_opposition": false,
+        "strict_majority": false
+      }
+    },
+    "compatible_0": {
+      "conversion": {
+        "checked": 220,
+        "reversed_sign_matches": 0
+      },
+      "response": {
+        "events": [
+          {
+            "step": 41,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 42,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 44,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 180,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 181,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 195,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 196,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 208,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 209,
+            "direction": "close",
+            "response": "excluded"
+          }
+        ],
+        "counts": {
+          "agree": 0,
+          "oppose": 0,
+          "flat": 0,
+          "excluded": 9
+        },
+        "eligible": 0,
+        "both_directions_no_opposition": false,
+        "strict_majority": false
+      }
+    },
+    "compatible_1": {
+      "conversion": {
+        "checked": 220,
+        "reversed_sign_matches": 0
+      },
+      "response": {
+        "events": [
+          {
+            "step": 36,
+            "direction": "close",
+            "aligned_gap_delta": 0.01164096,
+            "response": "agree"
+          },
+          {
+            "step": 111,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 113,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 115,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 116,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 118,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 121,
+            "direction": "close",
+            "aligned_gap_delta": -0.00083813,
+            "response": "flat"
+          },
+          {
+            "step": 151,
+            "direction": "open",
+            "aligned_gap_delta": 0.00805696,
+            "response": "agree"
+          },
+          {
+            "step": 156,
+            "direction": "close",
+            "aligned_gap_delta": -0.00446014,
+            "response": "oppose"
+          },
+          {
+            "step": 161,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 162,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 164,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 167,
+            "direction": "close",
+            "aligned_gap_delta": -0.00016784,
+            "response": "flat"
+          },
+          {
+            "step": 177,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 178,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 181,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 182,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 183,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 184,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 185,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 188,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 189,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 191,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 192,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 195,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 196,
+            "direction": "open",
+            "response": "excluded"
+          },
+          {
+            "step": 204,
+            "direction": "close",
+            "aligned_gap_delta": 0.00975085,
+            "response": "agree"
+          },
+          {
+            "step": 207,
+            "direction": "open",
+            "aligned_gap_delta": -0.00120318,
+            "response": "oppose"
+          },
+          {
+            "step": 217,
+            "direction": "close",
+            "response": "excluded"
+          },
+          {
+            "step": 218,
+            "direction": "open",
+            "response": "excluded"
+          }
+        ],
+        "counts": {
+          "agree": 3,
+          "oppose": 2,
+          "flat": 2,
+          "excluded": 23
+        },
+        "eligible": 7,
+        "both_directions_no_opposition": false,
+        "strict_majority": false
+      }
+    }
+  },
+  "expert_direction_check": true,
+  "response_support": "insufficient"
+}

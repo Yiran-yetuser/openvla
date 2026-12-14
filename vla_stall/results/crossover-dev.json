@@ -1,0 +1,218 @@
+{
+  "by_reason": {
+    "different_size": {
+      "continuation_difference": [
+        0,
+        0
+      ],
+      "continuation_mean": 0.0,
+      "executed_calls": 446,
+      "first_difference": [
+        0,
+        0
+      ],
+      "first_mean": 0.0,
+      "n": 3,
+      "pattern": {
+        "continuation": 0,
+        "first": 0,
+        "interaction": 0,
+        "unchanged": 3
+      },
+      "success": {
+        "AA": 2,
+        "AB": 2,
+        "BA": 2,
+        "BB": 2
+      }
+    },
+    "weak_support": {
+      "continuation_difference": [
+        1,
+        -1
+      ],
+      "continuation_mean": 0.0,
+      "executed_calls": 594,
+      "first_difference": [
+        1,
+        -1
+      ],
+      "first_mean": 0.0,
+      "n": 4,
+      "pattern": {
+        "continuation": 0,
+        "first": 0,
+        "interaction": 1,
+        "unchanged": 3
+      },
+      "success": {
+        "AA": 1,
+        "AB": 0,
+        "BA": 0,
+        "BB": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "AA": 1,
+      "AA_steps": 156,
+      "AB": 1,
+      "AB_calls": 135,
+      "AB_next_change": null,
+      "AB_steps": 156,
+      "BA": 1,
+      "BA_calls": 108,
+      "BA_next_change": null,
+      "BA_steps": 129,
+      "BB": 1,
+      "BB_steps": 129,
+      "fork_reason": "different_size",
+      "fork_step": 20,
+      "pattern": "unchanged",
+      "state": 0,
+      "task": 2
+    },
+    {
+      "AA": 1,
+      "AA_steps": 124,
+      "AB": 0,
+      "AB_calls": 199,
+      "AB_next_change": 21,
+      "AB_steps": 220,
+      "BA": 0,
+      "BA_calls": 199,
+      "BA_next_change": 42,
+      "BA_steps": 220,
+      "BB": 1,
+      "BB_steps": 150,
+      "fork_reason": "weak_support",
+      "fork_step": 20,
+      "pattern": "interaction",
+      "state": 8,
+      "task": 2
+    },
+    {
+      "AA": 1,
+      "AA_steps": 111,
+      "AB": 1,
+      "AB_calls": 87,
+      "AB_next_change": 21,
+      "AB_steps": 108,
+      "BA": 1,
+      "BA_calls": 94,
+      "BA_next_change": null,
+      "BA_steps": 115,
+      "BB": 1,
+      "BB_steps": 115,
+      "fork_reason": "different_size",
+      "fork_step": 20,
+      "pattern": "unchanged",
+      "state": 1,
+      "task": 3
+    },
+    {
+      "AA": 0,
+      "AA_steps": 220,
+      "AB": 0,
+      "AB_calls": 46,
+      "AB_next_change": 174,
+      "AB_steps": 220,
+      "BA": 0,
+      "BA_calls": 46,
+      "BA_next_change": 174,
+      "BA_steps": 220,
+      "BB": 0,
+      "BB_steps": 220,
+      "fork_reason": "weak_support",
+      "fork_step": 173,
+      "pattern": "unchanged",
+      "state": 4,
+      "task": 3
+    },
+    {
+      "AA": 0,
+      "AA_steps": 220,
+      "AB": 0,
+      "AB_calls": 35,
+      "AB_next_change": 186,
+      "AB_steps": 220,
+      "BA": 0,
+      "BA_calls": 35,
+      "BA_next_change": null,
+      "BA_steps": 220,
+      "BB": 0,
+      "BB_steps": 220,
+      "fork_reason": "weak_support",
+      "fork_step": 184,
+      "pattern": "unchanged",
+      "state": 5,
+      "task": 3
+    },
+    {
+      "AA": 0,
+      "AA_steps": 220,
+      "AB": 0,
+      "AB_calls": 17,
+      "AB_next_change": 203,
+      "AB_steps": 220,
+      "BA": 0,
+      "BA_calls": 17,
+      "BA_next_change": 203,
+      "BA_steps": 220,
+      "BB": 0,
+      "BB_steps": 220,
+      "fork_reason": "weak_support",
+      "fork_step": 202,
+      "pattern": "unchanged",
+      "state": 8,
+      "task": 3
+    },
+    {
+      "AA": 0,
+      "AA_steps": 220,
+      "AB": 0,
+      "AB_calls": 11,
+      "AB_next_change": 209,
+      "AB_steps": 220,
+      "BA": 0,
+      "BA_calls": 11,
+      "BA_next_change": 209,
+      "BA_steps": 220,
+      "BB": 0,
+      "BB_steps": 220,
+      "fork_reason": "different_size",
+      "fork_step": 208,
+      "pattern": "unchanged",
+      "state": 5,
+      "task": 6
+    }
+  ],
+  "source_sha256": "dcb21768aa38929b6237bdb342815041b8766728180be677b21d2b7a7b004822",
+  "summary": {
+    "continuation_difference": [
+      1,
+      -1
+    ],
+    "continuation_mean": 0.0,
+    "executed_calls": 1040,
+    "first_difference": [
+      1,
+      -1
+    ],
+    "first_mean": 0.0,
+    "n": 7,
+    "pattern": {
+      "continuation": 0,
+      "first": 0,
+      "interaction": 1,
+      "unchanged": 6
+    },
+    "success": {
+      "AA": 3,
+      "AB": 2,
+      "BA": 2,
+      "BB": 3
+    }
+  }
+}

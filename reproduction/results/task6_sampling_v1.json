@@ -1,0 +1,512 @@
+{
+  "lock": "dcf3db647db377e1dee85c999736cff75c039111",
+  "scope": "Exact design frequencies on two fixed teacher trajectories; no AR or policy inference.",
+  "input_sha256": {
+    "clean_task_split_audit_v1.json": "ac28212331930ba991eabfb462f12558cc122e33d05d0145c8ac1fbcf906d41a",
+    "clean_task_v1.json": "6f50c115f7d0e01aff5d36dfe4c8bd984615348f8395c1aae9dffa20876dd25a",
+    "clean_task_verification_v1.json": "7643ffadef54d01a406bc342fab2fecfd3f3bb41ca31dc34dec682a11e5db1c4",
+    "expert_correspondence_v1.json": "f0f2a852e0f1fb11e7bade60e6366f525cbe23b21e851727874911a74f8b0272",
+    "expert_replay_v1.json": "b6e0471cb57f7dd547592629020e859907cb941d94e3da0309d799e98bc5924a"
+  },
+  "smallest_grid_per_episode": {
+    "ranking": 6,
+    "ranking_and_precision": 24
+  },
+  "designs": {
+    "legacy": {
+      "frames_per_episode": 3,
+      "episodes": {
+        "394": {
+          "draws": 1,
+          "coverage_min_max": [
+            0,
+            1
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 1,
+              "rank_or_precision_misses": 1,
+              "step50_mean_bias": 2.7615176152
+            },
+            "raw": {
+              "rank_misses": 1,
+              "rank_or_precision_misses": 1,
+              "step50_mean_bias": 0.020836216
+            }
+          },
+          "rank_hits": 0,
+          "rank_and_precision_hits": 0
+        },
+        "212": {
+          "draws": 1,
+          "coverage_min_max": [
+            0,
+            1
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 1,
+              "rank_or_precision_misses": 1,
+              "step50_mean_bias": 27.3062330623
+            }
+          },
+          "rank_hits": 0,
+          "rank_and_precision_hits": 0
+        }
+      },
+      "joint": {
+        "draw_pairs": 1,
+        "rank_hits": {
+          "count": 0,
+          "percent": 0.0,
+          "meets_95pct": false
+        },
+        "rank_and_precision_hits": {
+          "count": 0,
+          "percent": 0.0,
+          "meets_95pct": false
+        }
+      }
+    },
+    "legacy_rotated": {
+      "frames_per_episode": 3,
+      "episodes": {
+        "394": {
+          "draws": 123,
+          "coverage_min_max": [
+            3,
+            3
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 17,
+              "rank_or_precision_misses": 101,
+              "step50_mean_bias": 0.0
+            },
+            "raw": {
+              "rank_misses": 18,
+              "rank_or_precision_misses": 104,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 105,
+          "rank_and_precision_hits": 19
+        },
+        "212": {
+          "draws": 123,
+          "coverage_min_max": [
+            3,
+            3
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 9,
+              "rank_or_precision_misses": 79,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 114,
+          "rank_and_precision_hits": 44
+        }
+      },
+      "joint": {
+        "draw_pairs": 15129,
+        "rank_hits": {
+          "count": 11970,
+          "percent": 79.119572,
+          "meets_95pct": false
+        },
+        "rank_and_precision_hits": {
+          "count": 836,
+          "percent": 5.525811,
+          "meets_95pct": false
+        }
+      }
+    },
+    "uniform_three": {
+      "frames_per_episode": 3,
+      "episodes": {
+        "394": {
+          "draws": 302621,
+          "coverage_min_max": [
+            7381,
+            7381
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 18372,
+              "rank_or_precision_misses": 190731,
+              "step50_mean_bias": 0.0
+            },
+            "raw": {
+              "rank_misses": 20707,
+              "rank_or_precision_misses": 189697,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 281130,
+          "rank_and_precision_hits": 103304
+        },
+        "212": {
+          "draws": 302621,
+          "coverage_min_max": [
+            7381,
+            7381
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 12003,
+              "rank_or_precision_misses": 196604,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 290618,
+          "rank_and_precision_hits": 106017
+        }
+      },
+      "joint": {
+        "draw_pairs": 91579469641,
+        "rank_hits": {
+          "count": 81701438340,
+          "percent": 89.213705,
+          "meets_95pct": false
+        },
+        "rank_and_precision_hits": {
+          "count": 10951980168,
+          "percent": 11.958991,
+          "meets_95pct": false
+        }
+      }
+    },
+    "one_per_third": {
+      "frames_per_episode": 3,
+      "episodes": {
+        "394": {
+          "draws": 68921,
+          "coverage_min_max": [
+            1681,
+            1681
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 3219,
+              "rank_or_precision_misses": 42900,
+              "step50_mean_bias": 0.0
+            },
+            "raw": {
+              "rank_misses": 3763,
+              "rank_or_precision_misses": 42485,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 64981,
+          "rank_and_precision_hits": 24074
+        },
+        "212": {
+          "draws": 68921,
+          "coverage_min_max": [
+            1681,
+            1681
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 2390,
+              "rank_or_precision_misses": 44288,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 66531,
+          "rank_and_precision_hits": 24633
+        }
+      },
+      "joint": {
+        "draw_pairs": 4750104241,
+        "rank_hits": {
+          "count": 4323250911,
+          "percent": 91.013811,
+          "meets_95pct": false
+        },
+        "rank_and_precision_hits": {
+          "count": 593014842,
+          "percent": 12.484249,
+          "meets_95pct": false
+        }
+      }
+    },
+    "grid_3": {
+      "frames_per_episode": 3,
+      "episodes": {
+        "394": {
+          "draws": 123,
+          "coverage_min_max": [
+            3,
+            3
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 6,
+              "rank_or_precision_misses": 72,
+              "step50_mean_bias": 0.0
+            },
+            "raw": {
+              "rank_misses": 9,
+              "rank_or_precision_misses": 75,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 114,
+          "rank_and_precision_hits": 48
+        },
+        "212": {
+          "draws": 123,
+          "coverage_min_max": [
+            3,
+            3
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 99,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 123,
+          "rank_and_precision_hits": 24
+        }
+      },
+      "joint": {
+        "draw_pairs": 15129,
+        "rank_hits": {
+          "count": 14022,
+          "percent": 92.682927,
+          "meets_95pct": false
+        },
+        "rank_and_precision_hits": {
+          "count": 1152,
+          "percent": 7.614515,
+          "meets_95pct": false
+        }
+      }
+    },
+    "grid_6": {
+      "frames_per_episode": 6,
+      "episodes": {
+        "394": {
+          "draws": 123,
+          "coverage_min_max": [
+            6,
+            6
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 33,
+              "step50_mean_bias": 0.0
+            },
+            "raw": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 30,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 123,
+          "rank_and_precision_hits": 90
+        },
+        "212": {
+          "draws": 123,
+          "coverage_min_max": [
+            6,
+            6
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 51,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 123,
+          "rank_and_precision_hits": 72
+        }
+      },
+      "joint": {
+        "draw_pairs": 15129,
+        "rank_hits": {
+          "count": 15129,
+          "percent": 100.0,
+          "meets_95pct": true
+        },
+        "rank_and_precision_hits": {
+          "count": 6480,
+          "percent": 42.831648,
+          "meets_95pct": false
+        }
+      }
+    },
+    "grid_12": {
+      "frames_per_episode": 12,
+      "episodes": {
+        "394": {
+          "draws": 123,
+          "coverage_min_max": [
+            12,
+            12
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 9,
+              "step50_mean_bias": 0.0
+            },
+            "raw": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 6,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 123,
+          "rank_and_precision_hits": 114
+        },
+        "212": {
+          "draws": 123,
+          "coverage_min_max": [
+            12,
+            12
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 18,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 123,
+          "rank_and_precision_hits": 105
+        }
+      },
+      "joint": {
+        "draw_pairs": 15129,
+        "rank_hits": {
+          "count": 15129,
+          "percent": 100.0,
+          "meets_95pct": true
+        },
+        "rank_and_precision_hits": {
+          "count": 11970,
+          "percent": 79.119572,
+          "meets_95pct": false
+        }
+      }
+    },
+    "grid_24": {
+      "frames_per_episode": 24,
+      "episodes": {
+        "394": {
+          "draws": 123,
+          "coverage_min_max": [
+            24,
+            24
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 0,
+              "step50_mean_bias": 0.0
+            },
+            "raw": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 0,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 123,
+          "rank_and_precision_hits": 123
+        },
+        "212": {
+          "draws": 123,
+          "coverage_min_max": [
+            24,
+            24
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 0,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 123,
+          "rank_and_precision_hits": 123
+        }
+      },
+      "joint": {
+        "draw_pairs": 15129,
+        "rank_hits": {
+          "count": 15129,
+          "percent": 100.0,
+          "meets_95pct": true
+        },
+        "rank_and_precision_hits": {
+          "count": 15129,
+          "percent": 100.0,
+          "meets_95pct": true
+        }
+      }
+    },
+    "census": {
+      "frames_per_episode": 123,
+      "episodes": {
+        "394": {
+          "draws": 1,
+          "coverage_min_max": [
+            1,
+            1
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 0,
+              "step50_mean_bias": 0.0
+            },
+            "raw": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 0,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 1,
+          "rank_and_precision_hits": 1
+        },
+        "212": {
+          "draws": 1,
+          "coverage_min_max": [
+            1,
+            1
+          ],
+          "units": {
+            "bins": {
+              "rank_misses": 0,
+              "rank_or_precision_misses": 0,
+              "step50_mean_bias": 0.0
+            }
+          },
+          "rank_hits": 1,
+          "rank_and_precision_hits": 1
+        }
+      },
+      "joint": {
+        "draw_pairs": 1,
+        "rank_hits": {
+          "count": 1,
+          "percent": 100.0,
+          "meets_95pct": true
+        },
+        "rank_and_precision_hits": {
+          "count": 1,
+          "percent": 100.0,
+          "meets_95pct": true
+        }
+      }
+    }
+  }
+}

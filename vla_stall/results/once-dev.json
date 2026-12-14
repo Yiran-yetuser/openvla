@@ -1,0 +1,322 @@
+{
+  "source_sha256": "1debec83f4ac666d5465f54d63a9d69b88b0db3525fa29f7b562a2763c33cfc3",
+  "summary": {
+    "alarmed": 8,
+    "comparisons": {
+      "all": {
+        "reverse_vs_greedy": {
+          "both_fail": 20,
+          "both_success": 79,
+          "control": 79,
+          "delta_pp": 1.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 80,
+          "n": 100,
+          "rescued": 1
+        },
+        "single_vs_greedy": {
+          "both_fail": 20,
+          "both_success": 79,
+          "control": 79,
+          "delta_pp": 1.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 80,
+          "n": 100,
+          "rescued": 1
+        },
+        "single_vs_mass": {
+          "both_fail": 19,
+          "both_success": 80,
+          "control": 81,
+          "delta_pp": -1.0,
+          "exact_p": 1.0,
+          "harmed": 1,
+          "intervention": 80,
+          "n": 100,
+          "rescued": 0
+        },
+        "single_vs_reverse": {
+          "both_fail": 20,
+          "both_success": 80,
+          "control": 80,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 80,
+          "n": 100,
+          "rescued": 0
+        }
+      },
+      "early": {
+        "reverse_vs_greedy": {
+          "both_fail": 1,
+          "both_success": 2,
+          "control": 2,
+          "delta_pp": 25.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 3,
+          "n": 4,
+          "rescued": 1
+        },
+        "single_vs_greedy": {
+          "both_fail": 1,
+          "both_success": 2,
+          "control": 2,
+          "delta_pp": 25.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 3,
+          "n": 4,
+          "rescued": 1
+        },
+        "single_vs_mass": {
+          "both_fail": 0,
+          "both_success": 3,
+          "control": 4,
+          "delta_pp": -25.0,
+          "exact_p": 1.0,
+          "harmed": 1,
+          "intervention": 3,
+          "n": 4,
+          "rescued": 0
+        },
+        "single_vs_reverse": {
+          "both_fail": 1,
+          "both_success": 3,
+          "control": 3,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 3,
+          "n": 4,
+          "rescued": 0
+        }
+      },
+      "later": {
+        "reverse_vs_greedy": {
+          "both_fail": 4,
+          "both_success": 0,
+          "control": 0,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 0,
+          "n": 4,
+          "rescued": 0
+        },
+        "single_vs_greedy": {
+          "both_fail": 4,
+          "both_success": 0,
+          "control": 0,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 0,
+          "n": 4,
+          "rescued": 0
+        },
+        "single_vs_mass": {
+          "both_fail": 4,
+          "both_success": 0,
+          "control": 0,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 0,
+          "n": 4,
+          "rescued": 0
+        },
+        "single_vs_reverse": {
+          "both_fail": 4,
+          "both_success": 0,
+          "control": 0,
+          "delta_pp": 0.0,
+          "exact_p": 1.0,
+          "harmed": 0,
+          "intervention": 0,
+          "n": 4,
+          "rescued": 0
+        }
+      }
+    },
+    "edited_per_arm": 6,
+    "executed_calls": {
+      "reverse": 676,
+      "single": 656
+    },
+    "max_mismatch_bins": 0.45992804023421263,
+    "no_opposite_match": 0,
+    "policy_steps": {
+      "reverse": 13200,
+      "single": 13180
+    },
+    "starts": 100
+  },
+  "triggered": [
+    {
+      "first": 20,
+      "greedy": 0,
+      "mass": 1,
+      "pair": {
+        "axis": 0,
+        "mismatch_bins": 0.0954310853764738,
+        "reverse": 31898,
+        "reverse_value": -0.07558387431794511,
+        "single": 31875,
+        "single_value": 0.07621370945607908
+      },
+      "reverse": 1,
+      "reverse_calls": 126,
+      "reverse_steps": 146,
+      "single": 1,
+      "single_calls": 109,
+      "single_steps": 129,
+      "state": 0,
+      "step": 20,
+      "task": 2
+    },
+    {
+      "first": 20,
+      "greedy": 0,
+      "mass": 1,
+      "pair": {
+        "axis": 2,
+        "mismatch_bins": 0.26934050834045237,
+        "reverse": 31856,
+        "reverse_value": 0.114632351024478,
+        "single": 31887,
+        "single_value": -0.11265756452784825
+      },
+      "reverse": 0,
+      "reverse_calls": 200,
+      "reverse_steps": 220,
+      "single": 0,
+      "single_calls": 200,
+      "single_steps": 220,
+      "state": 8,
+      "step": 20,
+      "task": 2
+    },
+    {
+      "first": 20,
+      "greedy": 1,
+      "mass": 1,
+      "pair": {
+        "axis": 0,
+        "mismatch_bins": 0.09543108537645698,
+        "reverse": 31911,
+        "reverse_value": -0.16138250862500247,
+        "single": 31862,
+        "single_value": 0.16201234376313634
+      },
+      "reverse": 1,
+      "reverse_calls": 94,
+      "reverse_steps": 114,
+      "single": 1,
+      "single_calls": 91,
+      "single_steps": 111,
+      "state": 1,
+      "step": 20,
+      "task": 3
+    },
+    {
+      "first": 142,
+      "greedy": 0,
+      "mass": 0,
+      "pair": {
+        "axis": 0,
+        "mismatch_bins": 0.0954310853764738,
+        "reverse": 31875,
+        "reverse_value": 0.07621370945607908,
+        "single": 31898,
+        "single_value": -0.07558387431794511
+      },
+      "reverse": 0,
+      "reverse_calls": 78,
+      "reverse_steps": 220,
+      "single": 0,
+      "single_calls": 78,
+      "single_steps": 220,
+      "state": 4,
+      "step": 142,
+      "task": 3
+    },
+    {
+      "first": 184,
+      "greedy": 0,
+      "mass": 0,
+      "pair": {
+        "axis": 1,
+        "mismatch_bins": 0.45992804023421263,
+        "reverse": 31861,
+        "reverse_value": 0.17346639609804337,
+        "single": 31919,
+        "single_value": -0.17623949167775177
+      },
+      "reverse": 0,
+      "reverse_calls": 36,
+      "reverse_steps": 220,
+      "single": 0,
+      "single_calls": 36,
+      "single_steps": 220,
+      "state": 5,
+      "step": 184,
+      "task": 3
+    },
+    {
+      "first": 202,
+      "greedy": 0,
+      "mass": 0,
+      "pair": null,
+      "reverse": 0,
+      "reverse_calls": 18,
+      "reverse_steps": 220,
+      "single": 0,
+      "single_calls": 18,
+      "single_steps": 220,
+      "state": 8,
+      "step": -1,
+      "task": 3
+    },
+    {
+      "first": 208,
+      "greedy": 0,
+      "mass": 0,
+      "pair": {
+        "axis": 0,
+        "mismatch_bins": 0.0954310853764738,
+        "reverse": 31937,
+        "reverse_value": -0.33297977723911687,
+        "single": 31836,
+        "single_value": 0.33360961237725084
+      },
+      "reverse": 0,
+      "reverse_calls": 12,
+      "reverse_steps": 220,
+      "single": 0,
+      "single_calls": 12,
+      "single_steps": 220,
+      "state": 5,
+      "step": 208,
+      "task": 6
+    },
+    {
+      "first": 20,
+      "greedy": 1,
+      "mass": 1,
+      "pair": null,
+      "reverse": 1,
+      "reverse_calls": 112,
+      "reverse_steps": 132,
+      "single": 1,
+      "single_calls": 112,
+      "single_steps": 132,
+      "state": 0,
+      "step": -1,
+      "task": 8
+    }
+  ]
+}

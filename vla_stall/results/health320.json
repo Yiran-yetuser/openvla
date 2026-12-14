@@ -1,0 +1,68 @@
+{
+  "mujoco": "3.2.0",
+  "robosuite": "1.4.1",
+  "soft_limit": 1024,
+  "after_close": [
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    },
+    {
+      "total": 34,
+      "obj": 0
+    }
+  ],
+  "mesh_descriptors_released": true
+}

@@ -1,0 +1,832 @@
+{
+  "lock": "88df6aa5c0589e942e9231fe0784bc6ea1093277",
+  "scope": "Archived two-row batches; no models were loaded. Not a timing result.",
+  "verified_signs_per_order": 21,
+  "dense_queries": 492,
+  "primary_order": [
+    0,
+    25,
+    10,
+    50
+  ],
+  "primary_queries": 469,
+  "primary_pass": false,
+  "schedules": [
+    {
+      "order": [
+        0,
+        10,
+        25,
+        50
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        123,
+        107
+      ],
+      "queries": 476,
+      "order_sha256": "e29e643f3d4c4faa082399dc053791e6389cf3e95d819a3618a1a85e8328c0db"
+    },
+    {
+      "order": [
+        0,
+        10,
+        25,
+        50
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        123,
+        110
+      ],
+      "queries": 479,
+      "order_sha256": "a5db1c9fc0dd1646d064372a319ffb26b7bc6e673b87917381a391b923f65423"
+    },
+    {
+      "order": [
+        0,
+        10,
+        50,
+        25
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        111,
+        123
+      ],
+      "queries": 480,
+      "order_sha256": "12ffc2a270196c7eb7d64ed900c5d29543c73efebec378f3f1199658f937a773"
+    },
+    {
+      "order": [
+        0,
+        10,
+        50,
+        25
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        113,
+        123
+      ],
+      "queries": 482,
+      "order_sha256": "52abd164cc4570029e15fa660c0b2c2905bf51bf669f44b561d89f1f0405fc79"
+    },
+    {
+      "order": [
+        0,
+        25,
+        10,
+        50
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        107
+      ],
+      "queries": 469,
+      "order_sha256": "0b9985f42c4bcaf5088eb638e99b816b4d3610a224ad37f8628b1be63d6fea8b"
+    },
+    {
+      "order": [
+        0,
+        25,
+        10,
+        50
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        110
+      ],
+      "queries": 472,
+      "order_sha256": "1cad9338653343907f55063f2e3b45bd0b070e9dd8925c2b003423eb6b4637ac"
+    },
+    {
+      "order": [
+        0,
+        25,
+        50,
+        10
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        107
+      ],
+      "queries": 469,
+      "order_sha256": "41c61bae5bad7dcca2129374ee679e8b8f2504fd79cf5019d7cee07a11c3b058"
+    },
+    {
+      "order": [
+        0,
+        25,
+        50,
+        10
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        110
+      ],
+      "queries": 472,
+      "order_sha256": "b51f13dcbeb7718f173a165542182ace079b336f0c915adb9799c331c986a64b"
+    },
+    {
+      "order": [
+        0,
+        50,
+        10,
+        25
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        111,
+        123
+      ],
+      "queries": 480,
+      "order_sha256": "2cc5b826937e9e0f030a9fe02f3f1ccd06b0da1d1ba63cde1bb0e62793c06a9e"
+    },
+    {
+      "order": [
+        0,
+        50,
+        10,
+        25
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        113,
+        123
+      ],
+      "queries": 482,
+      "order_sha256": "231faab032e1896e1f9f8b49f74f30a47d1c3e7b0b134123783b231990c784ed"
+    },
+    {
+      "order": [
+        0,
+        50,
+        25,
+        10
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        123
+      ],
+      "queries": 485,
+      "order_sha256": "15f0dbea6e1cf11d79c652ba8676dcdb5bef45e02b9b67eeaaa9d08ad014f4e4"
+    },
+    {
+      "order": [
+        0,
+        50,
+        25,
+        10
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        123
+      ],
+      "queries": 485,
+      "order_sha256": "0c5ce23ca4c81a12e45ee658556444bc8345e1e9acddb32a99b8bf712b2a62f2"
+    },
+    {
+      "order": [
+        10,
+        0,
+        25,
+        50
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        123,
+        107
+      ],
+      "queries": 476,
+      "order_sha256": "3b7f058aaddf87215b501f95735cf47dc969d458c0c4945479ca647c2da68648"
+    },
+    {
+      "order": [
+        10,
+        0,
+        25,
+        50
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        123,
+        110
+      ],
+      "queries": 479,
+      "order_sha256": "7405b81405f251d9501e36e0b5def881185f8a725c1a1d889cb301165453ac96"
+    },
+    {
+      "order": [
+        10,
+        0,
+        50,
+        25
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        111,
+        123
+      ],
+      "queries": 480,
+      "order_sha256": "d642f9fd50a0f50af0661542cbc56999c6c79c38587ed131ec5ece2c5b70bff3"
+    },
+    {
+      "order": [
+        10,
+        0,
+        50,
+        25
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        113,
+        123
+      ],
+      "queries": 482,
+      "order_sha256": "bf7de6c6b71c79484519c66d61636ede0e3dba201a4727ebf625fecca87166b4"
+    },
+    {
+      "order": [
+        10,
+        25,
+        0,
+        50
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        123,
+        107
+      ],
+      "queries": 476,
+      "order_sha256": "6a2cc7a2070e2e0034dd6490bc9f9c0ce809bc2b50785e5d0e33f5e65eed47c2"
+    },
+    {
+      "order": [
+        10,
+        25,
+        0,
+        50
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        123,
+        110
+      ],
+      "queries": 479,
+      "order_sha256": "73f878477c698933036c26f18eff840db19f40466e0199cf3868961f83942e13"
+    },
+    {
+      "order": [
+        10,
+        25,
+        50,
+        0
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        95,
+        123,
+        123,
+        123
+      ],
+      "queries": 464,
+      "order_sha256": "3e5ba08a29586b421c339d8b1f6605e3a83efef4729f185df348bb5004d68046"
+    },
+    {
+      "order": [
+        10,
+        25,
+        50,
+        0
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        102,
+        123,
+        123,
+        123
+      ],
+      "queries": 471,
+      "order_sha256": "62f6ba6384cb658c716e91a7ec93c724e16b2e88c6f101109775013323a8f200"
+    },
+    {
+      "order": [
+        10,
+        50,
+        0,
+        25
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        95,
+        123,
+        111,
+        123
+      ],
+      "queries": 452,
+      "order_sha256": "c059bca7636110e493a39db73a0c2efc9df20ec3c56d179b5a8ec7e582f03f8e"
+    },
+    {
+      "order": [
+        10,
+        50,
+        0,
+        25
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        102,
+        123,
+        113,
+        123
+      ],
+      "queries": 461,
+      "order_sha256": "24594d939863137f4561d44acbcf00c7a971fbab6ce107212705b023841b8521"
+    },
+    {
+      "order": [
+        10,
+        50,
+        25,
+        0
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        95,
+        123,
+        111,
+        123
+      ],
+      "queries": 452,
+      "order_sha256": "930f147def5e10ab46b08b3dbc50f23a497afefde61bc92e8325a380a9f90a1f"
+    },
+    {
+      "order": [
+        10,
+        50,
+        25,
+        0
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        102,
+        123,
+        113,
+        123
+      ],
+      "queries": 461,
+      "order_sha256": "4eb8a38c3ca5650136ea9a6be1c43e924de80256ce2430577bf64f9190ad694e"
+    },
+    {
+      "order": [
+        25,
+        0,
+        10,
+        50
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        107
+      ],
+      "queries": 469,
+      "order_sha256": "495e6127839697ce8eb87132e855f52c8947a326b32eb0ac4f8a5bbaa8d2ae92"
+    },
+    {
+      "order": [
+        25,
+        0,
+        10,
+        50
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        110
+      ],
+      "queries": 472,
+      "order_sha256": "8ee8196ab5600d0269987af95ee72b7aed7fed5e3cd19fe40a7da2a1b0412f49"
+    },
+    {
+      "order": [
+        25,
+        0,
+        50,
+        10
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        107
+      ],
+      "queries": 469,
+      "order_sha256": "734e38ea48e3603ade4e0a2f7983932ba064541f00c68690a3828a65b247b2f1"
+    },
+    {
+      "order": [
+        25,
+        0,
+        50,
+        10
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        110
+      ],
+      "queries": 472,
+      "order_sha256": "9b051f5aabe0b23a7da54eecf9cdf6117b3286f440a4d7372ed9fe0000ba5c1d"
+    },
+    {
+      "order": [
+        25,
+        10,
+        0,
+        50
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        123,
+        107
+      ],
+      "queries": 476,
+      "order_sha256": "364359436be1d4286752b74e8f8fe9afee0f9c918ecb37e08299a631ac5552f3"
+    },
+    {
+      "order": [
+        25,
+        10,
+        0,
+        50
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        123,
+        110
+      ],
+      "queries": 479,
+      "order_sha256": "44d86bae0735481cd4be0e0bfbd24013c8abe4349ab478c11a85fa12a97ea84c"
+    },
+    {
+      "order": [
+        25,
+        10,
+        50,
+        0
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        95,
+        123,
+        123,
+        123
+      ],
+      "queries": 464,
+      "order_sha256": "a02dfb68201abdac1322c683165b5babf2479ffcb76071c0c59317ff5c90b52c"
+    },
+    {
+      "order": [
+        25,
+        10,
+        50,
+        0
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        102,
+        123,
+        123,
+        123
+      ],
+      "queries": 471,
+      "order_sha256": "f5291ccc36928fc2b144cc633246f9180b218edf6c39d954a95357ff38abbb5e"
+    },
+    {
+      "order": [
+        25,
+        50,
+        0,
+        10
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        123
+      ],
+      "queries": 485,
+      "order_sha256": "154b0725491e46d1e04eb474993af001a4c8fdb66651f5849f2793e6124413b7"
+    },
+    {
+      "order": [
+        25,
+        50,
+        0,
+        10
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        123
+      ],
+      "queries": 485,
+      "order_sha256": "4a400e945140ccbce6694eb9a3998349d571a00d8509e3edb7a7f5ee31097b70"
+    },
+    {
+      "order": [
+        25,
+        50,
+        10,
+        0
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        95,
+        123,
+        123,
+        123
+      ],
+      "queries": 464,
+      "order_sha256": "2daf7f31895e0694607a41c53bb62e71f449d3f7cca4c178da83b1391807f9ae"
+    },
+    {
+      "order": [
+        25,
+        50,
+        10,
+        0
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        102,
+        123,
+        123,
+        123
+      ],
+      "queries": 471,
+      "order_sha256": "a54e22291c7b7ec2f80246462adeb76474eaad48de4af9d59a466bb3d4a2ef94"
+    },
+    {
+      "order": [
+        50,
+        0,
+        10,
+        25
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        111,
+        123
+      ],
+      "queries": 480,
+      "order_sha256": "5c0f421602fe58145534905bdb2bdf0155ba9e93d77186a6108fc005beebac1c"
+    },
+    {
+      "order": [
+        50,
+        0,
+        10,
+        25
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        123,
+        113,
+        123
+      ],
+      "queries": 482,
+      "order_sha256": "82627c9747815417c640e2b4f29252b31cde27083fa45fe1806275c71a958b24"
+    },
+    {
+      "order": [
+        50,
+        0,
+        25,
+        10
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        123
+      ],
+      "queries": 485,
+      "order_sha256": "80c9fcb7ec9401dcda0044cd80308ab4a934acc5d349a334365e50f948a97071"
+    },
+    {
+      "order": [
+        50,
+        0,
+        25,
+        10
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        123
+      ],
+      "queries": 485,
+      "order_sha256": "af56b135a894e8064bb7ef16ad6da57d6ee2fd9e4611dff558aa41011ec20c53"
+    },
+    {
+      "order": [
+        50,
+        10,
+        0,
+        25
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        95,
+        123,
+        111,
+        123
+      ],
+      "queries": 452,
+      "order_sha256": "46191e645b1a8338b3c67ba828361abf374f890a04ffdbeb0c9d28154cd3d10c"
+    },
+    {
+      "order": [
+        50,
+        10,
+        0,
+        25
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        102,
+        123,
+        113,
+        123
+      ],
+      "queries": 461,
+      "order_sha256": "e9766ea7f86b71c59da9434ed1ce8b0b3b1ee48b96dfabc46d7b53d6f18fba26"
+    },
+    {
+      "order": [
+        50,
+        10,
+        25,
+        0
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        95,
+        123,
+        111,
+        123
+      ],
+      "queries": 452,
+      "order_sha256": "3eaac073f4ec548e63b37e33ce5d3316b5aed42bbee0d8ffa7e2da131643af1f"
+    },
+    {
+      "order": [
+        50,
+        10,
+        25,
+        0
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        102,
+        123,
+        113,
+        123
+      ],
+      "queries": 461,
+      "order_sha256": "1d5076ee2a33e8956ade9d85480827a78cb408fe7675f2fe72683d7bb9903ba4"
+    },
+    {
+      "order": [
+        50,
+        25,
+        0,
+        10
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        123
+      ],
+      "queries": 485,
+      "order_sha256": "0d1173cf079af69a4174e7f7a6e1b29a1a6d68360722540115fcd26198ee508f"
+    },
+    {
+      "order": [
+        50,
+        25,
+        0,
+        10
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        123,
+        116,
+        123,
+        123
+      ],
+      "queries": 485,
+      "order_sha256": "48f1f6faad61153224dd53a50037c083a69e55edc32cb812e57876391568c2dc"
+    },
+    {
+      "order": [
+        50,
+        25,
+        10,
+        0
+      ],
+      "target_first": true,
+      "calls_0_10_25_50": [
+        95,
+        123,
+        123,
+        123
+      ],
+      "queries": 464,
+      "order_sha256": "1ff8676d1ce63d832e68be0ac916af86aa3e82badff509aa802e1ec802ee49e0"
+    },
+    {
+      "order": [
+        50,
+        25,
+        10,
+        0
+      ],
+      "target_first": false,
+      "calls_0_10_25_50": [
+        102,
+        123,
+        123,
+        123
+      ],
+      "queries": 471,
+      "order_sha256": "d9d0676f16185d4fa6cc9565b81ea43d78a30ec921a0acfba481c2ca140158f2"
+    }
+  ]
+}

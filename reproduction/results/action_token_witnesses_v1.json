@@ -1,0 +1,162 @@
+{
+  "lock": "ab20b1b4e19ef1599793deef513990c7ce1c1aea",
+  "scope": "Synthetic prompt-plus-continuation fixtures, not observed model generations.",
+  "decoder_sha256": "9ce241c5ca09a4bed73654d0ca509baaff0fc5887d0bdd62e360ca8254f7794a",
+  "numeric_pin": "badcb7bf0b4ca5376543a313a460b2ebea4a47dfc7de8c36b44fb1d71c28bf0a",
+  "prompt": [
+    1,
+    101,
+    102,
+    103,
+    104,
+    105,
+    29871
+  ],
+  "synthetic_eos": 2,
+  "live_token_evidence": "absent; historical generations cannot be certified",
+  "cases": {
+    "short_eos": {
+      "generated_suffix": [
+        31872,
+        31872,
+        2
+      ],
+      "legacy_slice": [
+        103,
+        104,
+        105,
+        29871,
+        31872,
+        31872,
+        2
+      ],
+      "valid_twin_suffix": [
+        31745,
+        31745,
+        31745,
+        31745,
+        31872,
+        31872,
+        31745
+      ],
+      "decoded_bins": [
+        254,
+        254,
+        254,
+        254,
+        127,
+        127,
+        254
+      ],
+      "identical_policy": [
+        0.9345425945274969,
+        0.8255380676715982,
+        0.8403299370209376,
+        0.11885535917343473,
+        -0.058783928155898946,
+        -0.05649642791599023,
+        0.996078431372549
+      ],
+      "numeric_gate_accepts_both": true,
+      "token_gate_rejection": "LIBERO action contract: expected seven newly generated IDs, got 3"
+    },
+    "below_action_range": {
+      "generated_suffix": [
+        31872,
+        31743,
+        31872,
+        31872,
+        31872,
+        31872,
+        31744
+      ],
+      "legacy_slice": [
+        31872,
+        31743,
+        31872,
+        31872,
+        31872,
+        31872,
+        31744
+      ],
+      "valid_twin_suffix": [
+        31872,
+        31745,
+        31872,
+        31872,
+        31872,
+        31872,
+        31744
+      ],
+      "decoded_bins": [
+        127,
+        254,
+        127,
+        127,
+        127,
+        127,
+        254
+      ],
+      "identical_policy": [
+        0.18336160451173777,
+        0.8255380676715982,
+        -0.028366059660911547,
+        0.0022875002399087574,
+        -0.058783928155898946,
+        -0.05649642791599023,
+        0.996078431372549
+      ],
+      "numeric_gate_accepts_both": true,
+      "token_gate_rejection": "LIBERO action contract: non-action ID before clipping"
+    },
+    "above_action_range": {
+      "generated_suffix": [
+        31872,
+        32000,
+        31872,
+        31872,
+        31872,
+        31872,
+        31744
+      ],
+      "legacy_slice": [
+        31872,
+        32000,
+        31872,
+        31872,
+        31872,
+        31872,
+        31744
+      ],
+      "valid_twin_suffix": [
+        31872,
+        31999,
+        31872,
+        31872,
+        31872,
+        31872,
+        31744
+      ],
+      "decoded_bins": [
+        127,
+        0,
+        127,
+        127,
+        127,
+        127,
+        254
+      ],
+      "identical_policy": [
+        0.18336160451173777,
+        -0.3842970137327325,
+        -0.028366059660911547,
+        0.0022875002399087574,
+        -0.058783928155898946,
+        -0.05649642791599023,
+        0.996078431372549
+      ],
+      "numeric_gate_accepts_both": true,
+      "token_gate_rejection": "LIBERO action contract: non-action ID before clipping"
+    }
+  }
+}
